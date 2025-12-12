@@ -1,0 +1,13 @@
+**[Bb]in/
+**[Oo]bj/
+
+.vs/
+*.user
+*.userprefs
+apphost.exe
+dotnet-portable
+
+receiver_public.key
+receiver_private.key
+ciphertext.bin
+ephemeral_pub.key
